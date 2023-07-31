@@ -1,0 +1,16 @@
+{
+  "buttons": [
+    {
+      "id" : 0,
+      "cls" : "red"
+    }, {
+      "id" : 1,
+      "cls" : "green"
+    }, {
+      "id" : 2,
+      "cls" : "blue"
+    }, {
+      "id" : 3,
+      "cls" : "gray"
+    }
+]}

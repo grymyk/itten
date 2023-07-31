@@ -1,13 +1,13 @@
 import React from "react";
 
 function ColorButton(props) {
-    let {value, handleClick, cls} = props;
+    let { cls, handleClick, value } = props;
 
     return (
         <button
-            value = {value}
-            onClick = {handleClick}
-            className = {cls}
+            className = { cls }
+            onClick = { handleClick }
+            value = { value }
         >
         </button>
     )

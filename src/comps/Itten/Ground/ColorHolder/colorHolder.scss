@@ -1,0 +1,23 @@
+.main_bg {
+  background: #808080;
+  float: left;
+  height: 160px;
+  margin: 10px auto 0;
+  padding: 0;
+  position: relative;
+  width: 160px;
+}
+
+.backg {
+  height: 50%;
+  position: absolute;
+  width: 50%;
+}
+
+.forward {
+  height: 50%;
+  left: 25%;
+  position: absolute;
+  top: 25%;
+  width: 50%;
+}

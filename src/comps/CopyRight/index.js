@@ -3,8 +3,8 @@ import React from 'react'
 import './footer.scss'
 
 function CopyRight() {
-	const email = 'myko@grymyk.com';
-	const year = '2021';
+	const email = 'grymyk@gmail.com';
+	const year = '2023';
 
 	return (
 		<div className="footer">
